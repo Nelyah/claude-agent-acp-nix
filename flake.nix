@@ -7,7 +7,7 @@
 
   outputs = { self, nixpkgs }:
     let
-      version = "0.115.1";
+      version = "0.116.0";
 
       supportedSystems = [
         "x86_64-linux"
@@ -16,8 +16,8 @@
         "aarch64-darwin"
       ];
 
-      srcHash = "sha256-1ILJLe0GQzOBKXhsKDJolNMDRHbIVTuBpxYiSR5HZNI=";
-      npmDepsHash = "sha256-VhZI3tqox/AVdMPzfIhjzYYugabvjOaF08sbXHwOkrw=";
+      srcHash = "sha256-RurO2ZRMhc2IzMX3065PDXeIlYq9rPnWXbaP/qDDpXo=";
+      npmDepsHash = "sha256-fnUQvu/RwXTw/Q2BE/5YzaJnqdlk8f0c2IdiuxhmnpM=";
 
       mkPackage = pkgs:
         pkgs.buildNpmPackage {
